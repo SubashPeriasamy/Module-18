@@ -59,4 +59,4 @@ print("Total number of Triangle in Graph :",
 <img width="1186" height="194" alt="image" src="https://github.com/user-attachments/assets/ff2c2558-6fc3-4fa6-a878-3dba5c18b3e4" />
 
 ## RESULT
-Therefore, the output is the example to write a Python program to **count the number of triangles** present in an **undirected graph** using matrix operations.
+Therefore, the output is the example to write a Python program to **count the number of triangles** present in an **undirected graph** using matrix operations
